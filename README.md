@@ -13,6 +13,10 @@ Go to Tools > Board > Boards Manager and in Boards Manager, search for RP2040. I
 
 Go to Tools > Board > Raspberry Pi/Pico/RP2040/RP2350 and choose Adafruit Feather RP2040 CAN
 
+In the sidebar on the left, go to Library Manager and search for `Adafruit MCP2515`. Click install and choose install all.
+
+After installing click on the tick at the top left to verify the code compiles correctly.
+
 Adafruit Feather should use  CS_PIN 19, you can check the expected pin by looking on the bottom of the board.
 
 This 
