@@ -24,3 +24,7 @@ This
 should have everything else you need for using the feather.
 
 [Feather Setup in Arduino IDE](https://learn.adafruit.com/adafruit-rp2040-can-bus-feather/arduino-ide-setup) if you need help setting it up.
+
+use led_finder to find led's.
+
+use button_finder to find buttons/switches.
